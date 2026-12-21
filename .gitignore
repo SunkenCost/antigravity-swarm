@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-tests/
+.rea-cache/
+.verify-tmp/
+.agswarm/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,26 @@
+{
+  "name": "antigravity-swarm",
+  "version": "1.0.0",
+  "description": "Standalone Antigravity Swarm multi-agent orchestration runtime, MCP server, CLI, and live web UI",
+  "type": "module",
+  "bin": {
+    "agswarm": "./dist/cli/index.js"
+  },
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:tests": "tsc -p tsconfig.test.json",
+    "test": "npm run build && npm run build:tests && node --test dist-tests/tests/*.test.js",
+    "start": "node dist/cli/index.js serve",
+    "demo": "node dist/cli/index.js demo"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
